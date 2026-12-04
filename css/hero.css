@@ -1021,6 +1021,11 @@ h1 span {
   transition: transform 150ms ease, background-color 150ms ease;
 }
 
+/* A hidden person stays in the page but is not shown. */
+.testimonial-person[hidden] {
+  display: none;
+}
+
 .testimonial-person[aria-expanded="true"] {
   background: #e8edff;
   color: #3157ad;
